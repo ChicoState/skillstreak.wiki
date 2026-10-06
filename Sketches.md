@@ -10,6 +10,8 @@ This sheet maps the five main screens and how the user moves between them. Arrow
 - **D – Skill detail.** One skill's full history: date started, days completed, days missed, and a link to its calendar history. This is the "recap" view a user could show someone else (for example, a physical therapist).
 - **E – Social.** Tabs for Home, Add Friend, and Chat. Home lists friends. **Add Friend** opens a search popup with a + next to each result. **Chat** opens a message list, and selecting a user opens the conversation thread.
 
+# Codex Prototype
+
 insert page 1 of codex thing here
 
 The first coded prototype of the sign-in screen. It is deliberately minimal (email, password, one primary button) so returning users can get to their progress quickly. The MVP currently uses a single demo account.
