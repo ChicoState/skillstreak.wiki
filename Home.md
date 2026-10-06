@@ -12,6 +12,6 @@ SkillStreak is a web app that helps people practice any skill consistently by tr
 - **Biggest open question:** 
 ## Phase I Pages
 
-- [[Phase I Report](https://github.com/ChicoState/skillstreak/wiki/Home/phaseI)](phaseI)
-- [[Personas & Scenarios](https://github.com/ChicoState/skillstreak/wiki/Home/Personas-&-Scenarios)](Personas-&-Scenarios)
-- [[Sketches](https://github.com/ChicoState/skillstreak/wiki/Home/sketches)](sketches)
+- [Sketches](sketches)
+- [Personas and Scenarios](personas)
+- [Phase I Report](phaseI)
