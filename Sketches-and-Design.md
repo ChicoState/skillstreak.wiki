@@ -1,6 +1,6 @@
 # Sketches
 
-insert the paper sketch here
+![Paper sketches of the core SkillStreak flows, screens A through E](paper_sketches.jpg)
 
 This sheet maps the five main screens and how the user moves between them. Arrows show navigation, and the bracketed letters on screen A mark which control leads to which screen.
 
@@ -12,10 +12,10 @@ This sheet maps the five main screens and how the user moves between them. Arrow
 
 # Codex Prototype
 
-insert page 1 of codex thing here
+![Early high-fidelity prototype: sign-in screen](mvp_login.png)
 
 The first coded prototype of the sign-in screen. It is deliberately minimal (email, password, one primary button) so returning users can get to their progress quickly. The MVP currently uses a single demo account.
 
-insert page 2 of codex thing here
+![Early high-fidelity prototype: dashboard](mvp_dashboard.png)
 
 The first coded version of screen A. Compared with the paper sketch, it adds a greeting with today's date, a "Today's Focus" banner showing how many habits are on track, and per-skill cards that show progress toward the **weekly target** ("3 of 4 days") alongside the streak. A short message under each card ("One more run keeps your week on pace") tells the user what to do next. A month calendar at the bottom gives a low-pressure look back at completed days. Social is visible in the sidebar but marked "Soon," since it is outside the Sprint 1 scope.
