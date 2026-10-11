@@ -75,8 +75,12 @@ The fixed button placement and the green = right, red = wrong colors make Duolin
 User need: The same layout and features on desktop and mobile, which matches our Sprint 1 cross-device goal.
 ## Conclusions
 
-!!! Discoveries derived from the methods and their findings. Interpret how the findings translate into new insights into UX design recommendations. Describe those recommendations and how they should shape future work. In this section, include the new design recommendations based on the latest user insights. !!!
+We need to develop an app with similar effectiveness to that of Duolingo, with the flexibility of Habitify, along with the group accountability of Cohorty. How we can practically do this is by being specific with reminders and progress reports, also allowing members to connect with friends & specific people to help more effectively push one another on in a competitive fashion without leaving it too simple.
 
 ## Caveats
 
-!!! Considerations and/or limitations to the methods you chose and the findings/conclusions drawn from them. In other words, give warnings if there are limitations to your research such as not being able to find enough users of a particular demographic, the methods not being able to expose certain information, assumptions you made, etc. !!!
+The first & obvious limitation of this is the fact that all of us are newer to the idea of UX design, and that may reflect itself in our use of tools. 
+
+Another issue is the heavy use of Personas, without getting any real perspectives from real customers, so most of our stories & use cases are not from real customers who would be interacting with our project.
+
+Something else is the lack of a tactile app or wireframes, only really having a few sketches to build our ideas off of and consider what the user experience may be like, we cannot practically click our way through a functional prototype, so a lot of feedback is theoretical in nature.
