@@ -22,7 +22,7 @@ We gathered informal feedback from approximately 30 software engineering student
 3. Evaluators worked through the MVP web application as their assigned persona, using the version available in mid-October 2026. Both started from the dashboard.
    - **Q1:** Will the user know what to do at this step?
    - **Q2:** If the user completes the correct action, will they know it worked and that they are making progress toward their goal?
-4. Each evaluator submitted a PDF containing a step-by-step walkthrough, their answers to both questions, and a summary of any issues they encountered (for Alex). See [Alex walkthrough](LINK) and [Ricky walkthrough](LINK).
+4. Each evaluator submitted a PDF containing a step-by-step walkthrough, their answers to both questions, and a summary of any issues they encountered (for Alex). 
 
 ### Demo Q&A (Informal Feedback)
 
@@ -36,7 +36,7 @@ We gathered informal feedback from approximately 30 software engineering student
    - What other features do you think would be useful?
    - What do you think of the current page design?
 3. During the second demonstration, the SE team asked one additional question: *What would motivate you to use the app?*
-4. Students shared their responses verbally. The SE team recorded the feedback and shared it with the UX team through Slack and a feedback document (see [Demo Feedback](LINK_TO_DOCX_OR_PDF)).
+4. Students shared their responses verbally. The SE team recorded the feedback and shared it with the UX team through Slack and a feedback document
 5. We also collected suggestions from the SE team through the project Slack channel. These are listed separately below because they represent feedback from developers rather than potential users.
 
 ## Findings
