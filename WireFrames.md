@@ -3,7 +3,7 @@
 
 These 33 wireframes cover the different interactions throughout SkillStreak, including error, empty, and confirmation states. They are organized into seven main flows. The first frame in each flow shows the default screen, while the remaining frames show the different states a user can reach from it.
 
-All wireframes use the same demo user (Tom Reyes, from our [Personas and Scenarios](Personas-&-Scenarios) page) and the same date. This allows the screens to be viewed as one continuous session rather than separate examples. The designs follow our established design system, using a warm and calm color palette with green for primary actions and amber for areas that need attention.
+All wireframes use the same demo user (Tom Reyes, from our [Personas and Scenarios](Personas-&-Scenarios) page) and the same date. This allows the screens to be viewed as one continuous session rather than separate examples. The wireframes are intentionally low-fidelity (grayscale, placeholder images, and lorem ipsum) so reviewers focus on layout and flow rather than visual style. Visual design will be applied in a later phase.
 
 ## How the Screens Connect
 
@@ -53,32 +53,33 @@ The Add and Edit pages use a more focused layout, with a single "← Dashboard" 
 ## 1. Sign In and Account Creation
 
 ### Sign In
-<img width="1440" height="960" alt="Sign in" src="https://github.com/user-attachments/assets/27634be1-47f0-4868-92c2-783d6f7225e7" />
+<img width="1440" height="960" alt="Sign in" src="https://github.com/user-attachments/assets/05d8369b-471a-4f7a-8426-21f678e6cb66" />
+
 
 Returning users can sign in using their @csuchico.edu email. Users who do not have an account can select "Create an account" to move to the registration page.
 
 
 ### Sign In – Error
-<img width="1440" height="960" alt="Sign in – error" src="https://github.com/user-attachments/assets/42322fbc-6719-45dd-8a1d-3b80401fe4a8" />
+<img width="1440" height="960" alt="Sign in – error" src="https://github.com/user-attachments/assets/1fd82915-5f8e-42a3-a5cb-5e93a216566d" />
 
 If sign-in fails, the message explains what went wrong. The email remains filled in, the password field is highlighted, and users are given the option to select "Forgot password?"
 
 *Addresses Phase I finding: vague error messages.*
 
 ### Create Account
-<img width="1440" height="960" alt="Create account" src="https://github.com/user-attachments/assets/ae0f4e76-1cb2-483b-a260-1d18b2df3e4e" />
+<img width="1440" height="960" alt="Create account" src="https://github.com/user-attachments/assets/1637ce1d-1820-4e50-b773-9ab95e4a27e9" />
 
 A simple three-field registration form restricted to campus email addresses.
 
 ### Create Account – Error
-<img width="1440" height="960" alt="Create account – error" src="https://github.com/user-attachments/assets/96aa15c3-8271-46f8-89fc-50a280947d07" />
+<img width="1440" height="960" alt="Create account – error" src="https://github.com/user-attachments/assets/770f65c2-6def-4cdb-a788-51cdb4b317c8" />
 
 Field-level error messages explain exactly what needs to be corrected, such as an email address that already has an account.
 
 ## 2. Dashboard
 
 ### Dashboard
-<img width="1440" height="1259" alt="Dashboard" src="https://github.com/user-attachments/assets/f7c6a25c-6b61-4f99-a6fa-eed2dd6414fb" />
+<img width="1440" height="1259" alt="Dashboard" src="https://github.com/user-attachments/assets/d3e9b6f2-56de-49c9-983e-385aa70391c3" />
 
 The main screen users see after signing in. The XP bar shows overall progress, while each skill card displays weekly progress toward its target, day indicators, a streak pill, and options to "Mark complete" or "View details".
 
@@ -87,17 +88,12 @@ Missed days use supportive language rather than warnings, allowing users to see 
 *Addresses Phase I weekly-target finding and demo feedback on gamification.*
 
 ### Dashboard – New User
-<img width="1440" height="960" alt="Dashboard – new user" src="https://github.com/user-attachments/assets/59b792bf-575d-4744-8187-04252d2660c7" />
+<img width="1440" height="960" alt="Dashboard – new user" src="https://github.com/user-attachments/assets/67506ed7-f93d-4481-b664-11e49e5c86a4" />
 
 An empty state for users who have just created an account. It provides two clear options to get started: browse the skill library or create a custom skill.
 
-### Dashboard – Timezone Setup
-<img width="1440" height="1479" alt="Dashboard – timezone setup" src="https://github.com/user-attachments/assets/b148a6bf-8758-412e-a5bb-43e17efbc855" />
-
-A one-time prompt shown during the user's first visit. This makes sure scheduled reminders and check-ins match the user's local day.
-
 ### Dashboard – Profile Menu Open
-<img width="1440" height="1259" alt="Dashboard – profile menu open" src="https://github.com/user-attachments/assets/39c46837-b445-4f9f-ba2b-d9d5b1915e7b" />
+<img width="1440" height="1259" alt="Dashboard – profile menu open" src="https://github.com/user-attachments/assets/c04aafcc-d2f3-4bb4-b2e3-84b396971c61" />
 
 
 Selecting the email menu in the top-right corner opens the options for Profile & settings and Log out.
@@ -105,7 +101,7 @@ Selecting the email menu in the top-right corner opens the options for Profile &
 *Addresses Phase I finding: account controls should be easy to access.*
 
 ### Dashboard – Skill Menu Open
-<img width="1440" height="1259" alt="Dashboard – skill menu open" src="https://github.com/user-attachments/assets/fb495e16-e972-42ba-87d1-9817e4e96b7a" />
+<img width="1440" height="1259" alt="Dashboard – skill menu open" src="https://github.com/user-attachments/assets/46358e66-18ea-4372-8357-7339fb89d4d3" />
 
 
 The "⋯" menu on each skill card provides access to Edit skill, View progress, Manage reminders, Pause practice, and Archive skill.
@@ -113,7 +109,7 @@ The "⋯" menu on each skill card provides access to Edit skill, View progress, 
 *Addresses cognitive walkthrough finding: users had no clear way to access reminders from an individual skill.*
 
 ### Dashboard – Practice Logged
-<img width="1440" height="987" alt="Dashboard – practice logged" src="https://github.com/user-attachments/assets/f3ca6673-13f4-4162-bd1a-6f9588cbabc0" />
+<img width="1440" height="987" alt="Dashboard – practice logged" src="https://github.com/user-attachments/assets/90a54190-a1b0-4cff-8ecb-193b942b7bb1" />
 
 
 After selecting "Mark complete", the skill card updates to show "Completed today — undo". A confirmation message also displays the XP earned.
@@ -121,7 +117,7 @@ After selecting "Mark complete", the skill card updates to show "Completed today
 *Addresses cognitive walkthrough finding: users could not always tell whether their actions were successful.*
 
 ### Dashboard – Bulk Select
-<img width="1440" height="1359" alt="Dashboard – bulk select" src="https://github.com/user-attachments/assets/77709eaa-a897-4a88-b0a7-2e005b3111db" />
+<img width="1440" height="1359" alt="Dashboard – bulk select" src="https://github.com/user-attachments/assets/6b3a854d-df7f-49f1-8e3f-e0475d05d2ca" />
 
 
 Checkboxes allow users to select multiple skills and archive or delete them together rather than managing each one individually.
@@ -129,7 +125,7 @@ Checkboxes allow users to select multiple skills and archive or delete them toge
 *Addresses demo feedback: bulk deletion.*
 
 ### Dashboard – Bulk Delete Confirm
-<img width="1440" height="1359" alt="Dashboard – bulk delete confirm" src="https://github.com/user-attachments/assets/8bc8b409-d8e0-442d-a117-f840d34ee6a1" />
+<img width="1440" height="1359" alt="Dashboard – bulk delete confirm" src="https://github.com/user-attachments/assets/ccfc215e-5d8c-43f3-9124-19010a907fd4" />
 
 
 Permanent deletion requires confirmation before continuing. Users are also given the option to archive their skills instead, allowing them to keep their progress history.
@@ -137,7 +133,7 @@ Permanent deletion requires confirmation before continuing. Users are also given
 ## 3. Skill Detail
 
 ### Skill Detail – Gym Workout
-<img width="1440" height="1223" alt="Skill detail – Gym workout" src="https://github.com/user-attachments/assets/7adee324-ae9b-4f2d-83d4-4ae1ec50f990" />
+<img width="1440" height="1223" alt="Skill detail – Gym workout" src="https://github.com/user-attachments/assets/28f98902-b415-4cb9-bb2c-817420604700" />
 
 
 A detailed view of an individual skill, including overall statistics, an 8-week progress recap against the weekly target, a monthly calendar, and practice history.
@@ -147,7 +143,7 @@ The "Share recap" and "Mark complete for today" buttons remain accessible at the
 *Addresses cognitive walkthrough finding: users had no clear way to review their progress over time or share it with someone else, such as a therapist.*
 
 ### Manage Reminders
-<img width="1440" height="1080" alt="Manage reminders" src="https://github.com/user-attachments/assets/ba4eccb0-cad3-4bc5-b243-9c09f2977540" />
+<img width="1440" height="1080" alt="Manage reminders" src="https://github.com/user-attachments/assets/56587947-d15e-4ca6-9b22-fec7f7011efc" />
 
 
 Users can manage reminders for an individual skill. Options include turning reminders on or off, selecting a time and specific days, and previewing the reminder message.
@@ -155,12 +151,13 @@ Users can manage reminders for an individual skill. Options include turning remi
 *Addresses cognitive walkthrough finding: both evaluators had trouble accessing the Reminders page.*
 
 ### Share Skill
-<img width="560" height="461" alt="Share skill" src="https://github.com/user-attachments/assets/b1d626c3-2720-41da-835c-4f92893b4422" />
+<img width="560" height="461" alt="Share skill" src="https://github.com/user-attachments/assets/066cf1a0-a848-4210-9e83-8a2a205eb537" />
+
 
 Generates a share code that another user can enter to add the same skill to their own account. Only the skill and its goal are shared, not the user's practice history.
 
 ### Share Skill – Copied
-<img width="560" height="461" alt="Share skill – copied" src="https://github.com/user-attachments/assets/f40892ae-5add-4912-ad34-bba59009d402" />
+<img width="560" height="461" alt="Share skill – copied" src="https://github.com/user-attachments/assets/c526be10-343b-40ae-9684-daf11168f53b" />
 
 
 A confirmation message appears after the share code has been copied.
@@ -170,7 +167,7 @@ A confirmation message appears after the share code has been copied.
 ## 4. Skill Library
 
 ### Skill Library
-<img width="1440" height="1010" alt="Skill library" src="https://github.com/user-attachments/assets/9a1ad846-dac1-4c13-9aa0-f99a66cb2a81" />
+<img width="1440" height="1010" alt="Skill library" src="https://github.com/user-attachments/assets/7ffb3c68-99df-4c2a-9750-37ed40c823a6" />
 
 
 Users can browse, search, and filter available skills by tag. Selecting "Add skill" adds an existing library skill to their routine, while "Create custom skill" allows them to make their own.
@@ -178,13 +175,13 @@ Users can browse, search, and filter available skills by tag. Selecting "Add ski
 Skills created by the user display a "My skill" label, along with options to Edit or Archive them.
 
 ### Skill Library – No Results
-<img width="1440" height="1010" alt="Skill library – no results" src="https://github.com/user-attachments/assets/8d206f58-9fbd-4dd3-9202-9ee3fa7528fb" />
+<img width="1440" height="1010" alt="Skill library – no results" src="https://github.com/user-attachments/assets/9af0ea50-5ce7-4cab-9048-610dd0179296" />
 
 
 An empty search state explains that no matching skills were found. Users can clear their search or create the skill themselves as a custom skill.
 
 ### Skill Library – Archived
-<img width="1440" height="1253" alt="Skill library – archived" src="https://github.com/user-attachments/assets/70c6f8f0-10f9-4e8d-8f67-579dd506d3c7" />
+<img width="1440" height="1253" alt="Skill library – archived" src="https://github.com/user-attachments/assets/bc5349f7-ef37-4e7c-b633-c9725733606b" />
 
 
 Archived skills remain available along with their previous progress history. Users can restore an archived skill with one click.
@@ -192,47 +189,26 @@ Archived skills remain available along with their previous progress history. Use
 ## 5. Add and Edit Skills
 
 ### Add Skill – Daily
-<img width="1200" height="1120" alt="Add skill – daily" src="https://github.com/user-attachments/assets/ef1d24ec-4799-40d4-8e9e-c0482b012400" />
+<img width="1200" height="1120" alt="Add skill – daily" src="https://github.com/user-attachments/assets/b07aaf57-48c8-4353-975d-df34f0680cd3" />
 
 
 The default skill creation form. When Daily is selected, the target field is hidden because the goal is to complete the activity every day.
 
-### Add Skill – Monthly
-<img width="1200" height="1120" alt="Add skill – monthly" src="https://github.com/user-attachments/assets/b9284302-acc4-4402-95f9-d13709dc46ca" />
-
-
-When Monthly is selected, the target field changes to "days per month (1–31)", allowing users to set a specific monthly goal.
-
-### Add Skill – Multiple Per Day
-<img width="1200" height="1120" alt="Add skill – multiple per day" src="https://github.com/user-attachments/assets/88bfa53c-de34-4132-ae24-93fb74a50860" />
-
-
-Allows users to create habits that need to be completed more than once per day. The target field changes to "times per day" to account for the additional frequency.
-
-*Addresses demo feedback: users wanted more flexibility in goal frequency.*
-
-### Add Skill – Reduce Habit
-<img width="1200" height="1131" alt="Add skill – reduce habit" src="https://github.com/user-attachments/assets/96c177e9-334c-4e99-b8b5-7ac7eba7d046" />
-
-
-The "Reduce a habit" option allows users to create a goal that gradually decreases over time. A preview of the schedule shows how the target changes, such as Week 1: 5 → Week 4: 2.
-
-*Addresses demo feedback: users wanted the ability to gradually reduce unwanted habits.*
 
 ### Add Skill – Validation
-<img width="1200" height="1182" alt="Add skill – validation" src="https://github.com/user-attachments/assets/8192b4c1-ad6f-4275-93b0-22f10a2cb4d4" />
+<img width="1200" height="1182" alt="Add skill – validation" src="https://github.com/user-attachments/assets/52601cb0-50ab-44de-8978-1f5d78b326c5" />
 
 
 If a required field is missing, a summary alert appears along with an error message next to the field that needs attention.
 
 ### Edit Skill
-<img width="1200" height="1194" alt="Edit skill" src="https://github.com/user-attachments/assets/3b15b9f0-2a1d-4afe-8a9b-8e609a6901c1" />
+<img width="1200" height="1194" alt="Edit skill" src="https://github.com/user-attachments/assets/07271a35-b28e-4e4d-87db-f91d1c336a47" />
 
 
 Uses the same form as Add Skill, but with the existing information already filled in. The "Delete skill" option is separated from the main actions to help prevent accidental deletion.
 
 ### Edit Skill – Delete Confirm
-<img width="1200" height="1120" alt="Edit skill – delete confirm" src="https://github.com/user-attachments/assets/a7892b1a-7183-4fa3-aa59-2bd3f0ee4f06" />
+<img width="1200" height="1120" alt="Edit skill – delete confirm" src="https://github.com/user-attachments/assets/1a63e3f9-e0a7-475d-941f-dbc2ae9944ae" />
 
 
 A confirmation message explains that deleting a skill is permanent and gives users the option to archive it instead.
@@ -242,49 +218,35 @@ A confirmation message explains that deleting a skill is permanent and gives use
 ## 6. Profile and Settings
 
 ### Profile & Settings
-<img width="1440" height="1341" alt="Profile   settings" src="https://github.com/user-attachments/assets/a2e54d2e-f61b-4be4-a1eb-489fa0f58341" />
+<img width="1440" height="1341" alt="Profile   settings" src="https://github.com/user-attachments/assets/dbeecd8b-482c-4ff4-b6c0-5ab0fd2bc3f3" />
 
 
-The settings page allows users to manage their missed-skills digest, timezone, reminder times and days, and application color palette. Users can choose between green, blue, and purple.
+The settings page allows users to manage their missed-skills digest, timezone, reminder times and days, and application color palette.
 
 *Addresses cognitive walkthrough finding: users had no clear way to access reminder settings.*
-
-### Profile & Settings – Saved
-<img width="1440" height="1341" alt="Profile   settings – saved" src="https://github.com/user-attachments/assets/08bf2aa3-e9bf-4f9c-a7ab-33597630ef58" />
-
-
-A "Settings saved" confirmation message appears after the user makes and saves changes.
 
 ## 7. Social
 
 ### Social – Friends
-<img width="1440" height="1000" alt="Social – friends" src="https://github.com/user-attachments/assets/5f1046e6-8a1e-4ec4-b7f7-7f753d7659f7" />
+<img width="1440" height="1000" alt="Social – friends" src="https://github.com/user-attachments/assets/728e2a1c-3a26-486c-9f6e-d5ab219edfa3" />
 
 
 Displays the user's friends, their levels, and the skills they share. A side panel also gives users an option to share one of their own skills.
 
 ### Social – Add Friend
-<img width="1440" height="1000" alt="Social – add friend" src="https://github.com/user-attachments/assets/a2559e54-f5e0-4ad0-91e0-73dabfee1fad" />
+<img width="1440" height="1000" alt="Social – add friend" src="https://github.com/user-attachments/assets/38a74fcf-e1d3-4e20-91e4-046c3f19bf59" />
 
 
 Users can search for other people by username. Search results display shared skills and provide an "+ Add" button to send a friend request.
 
-### Social – Request Sent
-<img width="1440" height="1000" alt="Social – request sent" src="https://github.com/user-attachments/assets/ba142e1a-8b2a-4029-88b1-24799758541f" />
-
-
-After sending a friend request, the button changes to "Request sent". A confirmation message explains that the friend will appear in the user's friends list once they accept.
-
-*Addresses cognitive walkthrough finding: users received no feedback after sending a friend request.*
-
 ### Social – Friend Profile
-<img width="1440" height="1000" alt="Social – friend profile" src="https://github.com/user-attachments/assets/938c539e-5144-4e54-ab8c-2cde173b2b75" />
+<img width="1440" height="1000" alt="Social – friend profile" src="https://github.com/user-attachments/assets/71fa89a5-6c83-47c5-8fae-59d93dd44327" />
 
 
 Displays a friend's level, the skills shared between both users, and their weekly progress.
 
 ### Social – Leaderboard
-<img width="1440" height="1000" alt="Social – leaderboard" src="https://github.com/user-attachments/assets/a3a28714-d94a-46e5-9e8a-cdfc1af77a29" />
+<img width="1440" height="1000" alt="Social – leaderboard" src="https://github.com/user-attachments/assets/dabb4bce-f99d-4ed9-bc01-5a1b35f96cca" />
 
 
 Displays weekly community rankings for individual skills. The current user's position is highlighted, with an explanation of how points are calculated underneath.
