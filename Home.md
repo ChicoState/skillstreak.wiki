@@ -6,17 +6,18 @@ SkillStreak is a web app that helps people practice any skill consistently by tr
 
 All three members contributed equally across both phases.
 
-| Member | Phase I | Phase II |
-|---|---|---|
-| **Erik Flores-Siemsen** | Competitive analysis, heuristic evaluation of Duolingo, Phase I report | Cognitive walkthrough planning, wireframes, Phase II report |
-| **Logan Roche** | Competitive analysis, personas & scenarios, paper sketches | Demo Q&A, wireframes, Phase II report |
-| **Branson Bergmann** | Personas & scenarios, paper sketches, coded prototype screens | Cognitive walkthrough, wireframes, Phase II report |
+| Member | Phase I | Phase II | Phase III
+|---|---|---|---|
+| **Erik Flores-Siemsen** | Competitive analysis, heuristic evaluation of Duolingo, Phase I report | Cognitive walkthrough planning, wireframes, Phase II report | Usability Test, Prototype coding, Protocol Writing |
+| **Logan Roche** | Competitive analysis, personas & scenarios, paper sketches | Demo Q&A, wireframes, Phase II report | Usability Test, coded prototype, informed consent writing  |
+| **Branson Bergmann** | Personas & scenarios, paper sketches | Cognitive walkthrough, wireframes, Phase II report | Usability Test, coded prototype screens, sprint planning, informed consent writing |
 
 ## User-Centered Design Artifacts
 
 - [Personas and Scenarios](Personas-&-Scenarios)
 - [Sketches and Design](Sketches-and-Design)
 - [Wireframes](Wireframes)
+- [Prototype](Prototype)
 
 ## Phase I: Analyzing Users, Competitors, and Initial Designs
 
@@ -41,3 +42,9 @@ All three members contributed equally across both phases.
 - **Personas and scenarios:** TODO: "No changes" or what changed
 
 [Full Phase II report](Phase-2)
+
+## Phase III: Prototyping
+
+**Executive Summary**
+
+[Full Phase III Report](Phase-3)
