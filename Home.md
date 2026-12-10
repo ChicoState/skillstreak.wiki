@@ -43,8 +43,12 @@ All three members contributed equally across both phases.
 
 [Full Phase II report](Phase-2)
 
-## Phase III: Prototyping
+## Phase III: Usability Evaluation
 
 **Executive Summary**
+
+- **Prototype:**
+- **Protocol:**
+- **Usability Test:**
 
 [Full Phase III Report](Phase-3)
