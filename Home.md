@@ -1,54 +1,60 @@
 # SkillStreak
-
+ 
 SkillStreak is a web app that helps people practice any skill consistently by tracking streaks and weekly progress, and making it easy to get back on track after a missed day.
-
+ 
 ## UX Team
-
-All three members contributed equally across both phases.
-
+ 
+All three members contributed equally across all three phases.
+ 
 | Member | Phase I | Phase II | Phase III
 |---|---|---|---|
 | **Erik Flores-Siemsen** | Competitive analysis, heuristic evaluation of Duolingo, Phase I report | Cognitive walkthrough planning, wireframes, Phase II report | Usability Test, Prototype coding, Protocol Writing |
 | **Logan Roche** | Competitive analysis, personas & scenarios, paper sketches | Demo Q&A, wireframes, Phase II report | Usability Test, coded prototype, informed consent writing  |
 | **Branson Bergmann** | Personas & scenarios, paper sketches | Cognitive walkthrough, wireframes, Phase II report | Usability Test, coded prototype screens, sprint planning, informed consent writing |
-
+ 
 ## User-Centered Design Artifacts
-
+ 
 - [Personas and Scenarios](Personas-&-Scenarios)
 - [Sketches and Design](Sketches-and-Design)
-- [Wireframes](Wireframes)
+- [Wireframes](WireFrames)
 - [Prototype](Prototype)
-
+ 
 ## Phase I: Analyzing Users, Competitors, and Initial Designs
-
+ 
 **Executive Summary**
-
+ 
 - **Who we're designing for:** people who want to build a habit but fall off after a busy week, such as a college student juggling exams, a commuter who wants to surf before work, and a retiree doing therapy exercises.
 - **What we studied:** we compared three competitors (Habitify, Duolingo, Cohorty) and ran a heuristic evaluation of Duolingo, the best-known streak-based app, against Nielsen's 10 usability heuristics (7.67/10 overall).
 - **What we learned:** always-visible progress keeps people coming back, but all-or-nothing streaks and guilt-driven prompts push them away once they slip. Upsells and buried account settings add friction.
 - **What it means for SkillStreak:** show progress right after sign-in, measure consistency against a weekly target instead of only an unbroken streak, keep screens free of pop-ups, and keep account controls one click away.
 - **Where we ended up:** personas, scenarios, paper sketches of five core screens, and a first coded prototype of sign-in and the dashboard.
 - **Biggest open question:** whether weekly targets and friendly competition actually keep people coming back after a missed day. Phase I relied on personas, not real users.
-
+ 
 [Full Phase I report](Phase-1)
-
+ 
 ## Phase II: Refining Interaction and Designing Wireframes
-
+ 
 **Executive Summary**
-
-- **Demo Q&A:** TODO: top 1–2 things the SE class said
-- **Cognitive walkthrough:** TODO: top 1–2 places evaluators got stuck or confused
+ 
+- **Demo Q&A:** About 30 CSCI 430 students most wanted social features built around people they already know, plus friendly competition and rewards for staying consistent. They also asked for more flexible goals, such as reducing a bad habit or checking in several times a day.
+- **Cognitive walkthrough:** Both evaluators added a skill without trouble but could not reach Reminders, since nothing in the navigation or on a skill links to it. Alex's evaluator also found no way to share progress with a therapist or review growth over time.
 - **How the design changed:** weekly-target progress became the main metric on the dashboard; we added a skill detail/recap screen, reminder times, confirmation messages, a delete confirmation, and error and empty states; and we made navigation and wording consistent across every screen.
-- **Personas and scenarios:** TODO: "No changes" or what changed
-
+- **Personas and scenarios:** No changes. The walkthroughs and demo feedback supported the goals already in our personas.
+ 
 [Full Phase II report](Phase-2)
-
+ 
 ## Phase III: Usability Evaluation
-
+ 
 **Executive Summary**
-
-- **Prototype:**
-- **Protocol:**
-- **Usability Test:**
-
+ 
+**[Try the published prototype](https://www.figma.com/design/Md49c7g8en0xlQWyt58tPp/Prototype?node-id=0-1)** · [Usability test protocol (PDF)](https://raw.githubusercontent.com/wiki/ChicoState/skillstreak/Skill_Streak_Protocol.pdf)
+ 
+For this sprint we finished an interactive Figma prototype of SkillStreak and ran a formative usability test with four participants. Each participant thought aloud while completing seven tasks covering the dashboard, the skill library, custom skills, sharing, friends' profiles, the leaderboard, and reminders. After each task they rated how easy it was and how satisfied they were on a 1–5 scale.
+ 
+The core of the app works. Participants were marked as completing all 28 task attempts, and four of the seven tasks averaged a perfect 5 for ease: marking a skill complete, adding a skill from the library, viewing a friend's profile, and finding a leaderboard rank. When we asked what they liked, participants most often named the skill library and the social features.
+ 
+Reminders are still the weakest part of the design, which is the same problem our Phase II walkthroughs found. Task 7 (checking a skill's schedule and reminders) scored lowest, with an average ease of 3.25, and three of the four participants said the options menu (the three dots) was hard to find or should be on every skill. Part of this comes from the prototype, which only had that menu on one skill, but participants also expected to reach reminders from the skill card itself. Sharing progress was the second weak spot (average ease 4.0), and two participants said a share button belongs on the skill instead of behind a menu.
+ 
+Our main recommendations are to put the options menu on every skill card, add a visible share button to each skill, explain the reminder symbols, and make a friend's skill levels and full skill list easier to read. The skill library, the custom-skill flow, the social tab, and the leaderboard tested well, and we recommend keeping them as they are. Two participants also said they would be more likely to use SkillStreak as a mobile app than as a website.
+ 
 [Full Phase III Report](Phase-3)
