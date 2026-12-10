@@ -5,7 +5,7 @@
 In Phase II we turned feedback from the class demos and two cognitive walkthroughs into a full set of wireframes. The walkthroughs showed that people could add a skill without trouble but got lost when they tried to set reminders, share progress, or look at a friend's activity. For Phase III we built those wireframes into a clickable Figma prototype and tested it with real participants for the first time. We wanted to know whether the Phase II changes fixed those problems, and which parts of the design still slow people down.
  
 **Prototype:** [SkillStreak Figma prototype](https://www.figma.com/design/Md49c7g8en0xlQWyt58tPp/Prototype?node-id=0-1)
-**Protocol:** [Usability test protocol (PDF)](https://raw.githubusercontent.com/wiki/ChicoState/skillstreak/Skill_Streak_Protocol.pdf)
+**Protocol:** [Usability test protocol (PDF)](https://docs.google.com/document/d/1Rb_feHSHoWyA7KxhK1Zbbhq4Ow7rnRQumAol6HkYKWU/edit?usp=sharing)
 **Data:** [Data collection spreadsheet](https://docs.google.com/spreadsheets/d/1mH36uHQ-f4hWGIloPIYRnDTcAUeFiUpx8D941CPJxxg/edit?usp=sharing)
  
 ## Methods
